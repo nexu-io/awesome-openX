@@ -107,6 +107,7 @@
 | 🔥 **[FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill)** | Paid Video Converters | 🧩 | MIT | 18.2k | 41 FFmpeg tools with a machine-readable contract and MCP server for coding agents. |
 | 🔥 **[Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts)** | Animated Video SaaS | 🧩 | MIT | 7.4k | Create animated story shorts (2D characters in 3D worlds) via Three.js + Remotion. |
 | **[Claude Motion Design](https://github.com/howseen-ai/claude-motion-design)** | After Effects | 🧩 | MIT | 976 | Make motion design videos in pure code (HTML + Playwright + FFmpeg). |
+| **[Orkas VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** | CapCut | 🧩 | MIT | ![Stars](https://img.shields.io/github/stars/Orkas-AI/Orkas-VideoStudio?style=flat-square&label=) | Edit existing footage, add motion graphics and captions, and render a checked MP4 with coding agents. |
 
 ---
 
